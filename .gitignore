@@ -1,0 +1,6 @@
+*_prices.csv
+prices*.csv
+__pycache__/
+CLAUDE.local.md
+.bridge/
+.env
